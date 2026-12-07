@@ -18,7 +18,7 @@
 **0:20–0:50 — Overview**  
 “The dashboard starts with a reproducible sample of 100 reviews. I can filter by star rating or theme. Theme cards show how many reviews mention each area and recurring words. A review can appear in more than one theme, so those counts do not add up to 100.”
 
-**0:50–1:25 — Evidence and response**  
+**0:50–1:20 — Evidence and response**
 “I’ll open a source review by its stable ID. The default reply draft is local. Staywise also has an optional AI action, but it is off until I explicitly confirm that this one review may be sent to Gemini. Evidence Lock rejects any quoted excerpt that is not an exact match in the source. I can edit an accepted reply, but it is still a draft; only after I approve it is the text ready to copy. The app never publishes it.”
 
 **1:20–1:45 — Evaluation**  
