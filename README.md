@@ -24,6 +24,18 @@ Run those commands from the project folder. `npm run dev` starts both services t
 - **Responsible use:** all analysis stays local by default. If enabled, only one selected review and its rating are sent to Google Gemini after the user checks a consent box and clicks the analysis button. No batch upload, auto-posting, or identity enrichment is performed.
 - **Portfolio materials:** `PRESENTATION_NOTES.md` contains the project write-up, limitations, and a two-minute recording script.
 
+## Demo and screenshots
+
+[Watch the two-minute project demo](https://1drv.ms/v/c/23115115f416c398/IQBOuPIBC8K_Q6z7UWxqK382AR45qNGAnHoYdDaHB7B-Dw0?e=7HNINt)
+
+### Overview dashboard
+
+![Staywise overview dashboard showing review metrics, theme patterns, response studio, and source reviews](docs/screenshots/staywise-overview.png)
+
+### Filtered review workflow
+
+![Staywise filtered review list showing the rating and theme filters and source-linked feedback](docs/screenshots/staywise-filtered-reviews.png)
+
 ## Dataset and method
 
 The user-provided TripAdvisor CSV contains 20,491 rows with `Review` and `Rating` fields. `data/reviews_sample.csv` is a reproducible 100-row sample selected with seed 42. Theme tags use a visible deterministic keyword taxonomy, and a review can match multiple themes. The summaries show recurring words and source reviews, rather than making unsupported generated claims. Reply text comes from conservative templates.
