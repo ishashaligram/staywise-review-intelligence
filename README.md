@@ -26,7 +26,22 @@ Run those commands from the project folder. `npm run dev` starts both services t
 
 ## Demo and screenshots
 
-[Watch the two-minute project demo](https://1drv.ms/v/c/23115115f416c398/IQBOuPIBC8K_Q6z7UWxqK382AR45qNGAnHoYdDaHB7B-Dw0?e=7HNINt)
+[Watch the muted project demo](https://1drv.ms/v/c/23115115f416c398/IQAAZdlGEwFYTIf5sQIZi7ppAdTy87WULjNZzFbalJibd3I?e=vK2AbP)
+
+### Demo workflow
+
+```mermaid
+flowchart LR
+    A[Overview: 100-review sample] --> B[Filter: Facilities & amenities]
+    B --> C[63 matching reviews]
+    C --> D[Inspect source-linked review TR-01042]
+    D --> E[Optional Gemini panel is not configured in this recording]
+    E --> F[Review editable reply draft]
+    F --> G[Approve to make the reply ready to copy]
+    G --> H[Return to the 100-review overview]
+```
+
+In the recording, the optional AI feature is not configured, so the demonstration stays in local mode. Approval only prepares the draft for copying; the app does not publish it. The video focuses on the overview and response workflow; it does not show the Evaluation page.
 
 ### Overview dashboard
 
