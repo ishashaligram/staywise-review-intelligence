@@ -1,0 +1,177 @@
+[
+  {
+    "id": "E01",
+    "question": "How many reviews are included in this demo sample?",
+    "kind": "sample_size",
+    "target": null,
+    "expected": 100
+  },
+  {
+    "id": "E02",
+    "question": "How many sampled reviews have a 1-star rating?",
+    "kind": "rating_count",
+    "target": 1,
+    "expected": 9
+  },
+  {
+    "id": "E03",
+    "question": "How many sampled reviews have a 2-star rating?",
+    "kind": "rating_count",
+    "target": 2,
+    "expected": 10
+  },
+  {
+    "id": "E04",
+    "question": "How many sampled reviews have a 3-star rating?",
+    "kind": "rating_count",
+    "target": 3,
+    "expected": 9
+  },
+  {
+    "id": "E05",
+    "question": "How many sampled reviews have a 4-star rating?",
+    "kind": "rating_count",
+    "target": 4,
+    "expected": 27
+  },
+  {
+    "id": "E06",
+    "question": "How many sampled reviews have a 5-star rating?",
+    "kind": "rating_count",
+    "target": 5,
+    "expected": 45
+  },
+  {
+    "id": "E07",
+    "question": "What is the mean rating in the sample, rounded to two decimals?",
+    "kind": "rating_mean",
+    "target": null,
+    "expected": 3.89
+  },
+  {
+    "id": "E08",
+    "question": "How many sampled reviews mention Staff & service?",
+    "kind": "theme_count",
+    "target": "Staff & service",
+    "expected": 72
+  },
+  {
+    "id": "E09",
+    "question": "How many sampled reviews mention Room & cleanliness?",
+    "kind": "theme_count",
+    "target": "Room & cleanliness",
+    "expected": 92
+  },
+  {
+    "id": "E10",
+    "question": "How many sampled reviews mention Location & access?",
+    "kind": "theme_count",
+    "target": "Location & access",
+    "expected": 71
+  },
+  {
+    "id": "E11",
+    "question": "How many sampled reviews mention Food & breakfast?",
+    "kind": "theme_count",
+    "target": "Food & breakfast",
+    "expected": 70
+  },
+  {
+    "id": "E12",
+    "question": "How many sampled reviews mention Value & booking?",
+    "kind": "theme_count",
+    "target": "Value & booking",
+    "expected": 46
+  },
+  {
+    "id": "E13",
+    "question": "How many sampled reviews mention Facilities & amenities?",
+    "kind": "theme_count",
+    "target": "Facilities & amenities",
+    "expected": 53
+  },
+  {
+    "id": "E14",
+    "question": "How many reviews are in the positive rating band?",
+    "kind": "sentiment_count",
+    "target": "Positive",
+    "expected": 72
+  },
+  {
+    "id": "E15",
+    "question": "How many reviews are in the mixed rating band?",
+    "kind": "sentiment_count",
+    "target": "Mixed",
+    "expected": 9
+  },
+  {
+    "id": "E16",
+    "question": "How many reviews are in the critical rating band?",
+    "kind": "sentiment_count",
+    "target": "Critical",
+    "expected": 19
+  },
+  {
+    "id": "E17",
+    "question": "Does source review TR-00213 exist in the supplied sample?",
+    "kind": "source_exists",
+    "target": "TR-00213",
+    "expected": true
+  },
+  {
+    "id": "E18",
+    "question": "Does source review TR-00820 exist in the supplied sample?",
+    "kind": "source_exists",
+    "target": "TR-00820",
+    "expected": true
+  },
+  {
+    "id": "E19",
+    "question": "Does source review TR-00870 exist in the supplied sample?",
+    "kind": "source_exists",
+    "target": "TR-00870",
+    "expected": true
+  },
+  {
+    "id": "E20",
+    "question": "Does source review TR-00977 exist in the supplied sample?",
+    "kind": "source_exists",
+    "target": "TR-00977",
+    "expected": true
+  },
+  {
+    "id": "E21",
+    "question": "Does source review TR-01042 exist in the supplied sample?",
+    "kind": "source_exists",
+    "target": "TR-01042",
+    "expected": true
+  },
+  {
+    "id": "E22",
+    "question": "Does source review TR-01052 exist in the supplied sample?",
+    "kind": "source_exists",
+    "target": "TR-01052",
+    "expected": true
+  },
+  {
+    "id": "E23",
+    "question": "Does source review TR-01424 exist in the supplied sample?",
+    "kind": "source_exists",
+    "target": "TR-01424",
+    "expected": true
+  },
+  {
+    "id": "E24",
+    "question": "Does source review TR-01502 exist in the supplied sample?",
+    "kind": "source_exists",
+    "target": "TR-01502",
+    "expected": true
+  },
+  {
+    "id": "E25",
+    "question": "Does source review TR-01833 exist in the supplied sample?",
+    "kind": "source_exists",
+    "target": "TR-01833",
+    "expected": true
+  }
+]

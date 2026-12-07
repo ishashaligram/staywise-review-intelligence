@@ -1,0 +1,1287 @@
+{
+  "dataset": "100-row seed-42 sample",
+  "annotation": "AI-assisted, single-annotator development references. These same 30 examples were used to refine the rules; they are not an independent or held-out benchmark.",
+  "themeQuality": {
+    "total": 30,
+    "exactMatches": 30,
+    "exactMatchRate": 1,
+    "microPrecision": 1,
+    "microRecall": 1,
+    "microF1": 1,
+    "perTheme": {
+      "Staff & service": {
+        "truePositive": 19,
+        "falsePositive": 0,
+        "falseNegative": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "Room & cleanliness": {
+        "truePositive": 27,
+        "falsePositive": 0,
+        "falseNegative": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "Location & access": {
+        "truePositive": 19,
+        "falsePositive": 0,
+        "falseNegative": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "Value & booking": {
+        "truePositive": 13,
+        "falsePositive": 0,
+        "falseNegative": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "Facilities & amenities": {
+        "truePositive": 19,
+        "falsePositive": 0,
+        "falseNegative": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "Food & breakfast": {
+        "truePositive": 12,
+        "falsePositive": 0,
+        "falseNegative": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "General experience": {
+        "truePositive": 1,
+        "falsePositive": 0,
+        "falseNegative": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    "results": [
+      {
+        "id": "Q01",
+        "sourceId": "TR-00213",
+        "reason": "Mentions helpful service, a clean comfortable room, walkable location, expensive parking, and hotel amenities; nearby restaurants are a location detail, not a food review.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q02",
+        "sourceId": "TR-00820",
+        "reason": "Praises staff hospitality and the French Quarter location.",
+        "expectedThemes": [
+          "Location & access",
+          "Staff & service"
+        ],
+        "predictedThemes": [
+          "Location & access",
+          "Staff & service"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q03",
+        "sourceId": "TR-00977",
+        "reason": "Focuses on a very small/noisy room, a good location, and paid parking; the room view is not a separate amenity.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q04",
+        "sourceId": "TR-01052",
+        "reason": "Describes room noise, weak air conditioning, an adequate breakfast, and poor value for the price.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Room & cleanliness",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Room & cleanliness",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q05",
+        "sourceId": "TR-01502",
+        "reason": "Only gives a brief overall impression without a specific operational topic.",
+        "expectedThemes": [
+          "General experience"
+        ],
+        "predictedThemes": [
+          "General experience"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q06",
+        "sourceId": "TR-01833",
+        "reason": "Covers room noise, access for drivers, free parking, and pleasant desk staff.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q07",
+        "sourceId": "TR-02280",
+        "reason": "Praises staff and housekeeping for a clean, comfortable property.",
+        "expectedThemes": [
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "predictedThemes": [
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q08",
+        "sourceId": "TR-03350",
+        "reason": "Describes delayed check-in, lack of explanation, and a room/reservation mismatch.",
+        "expectedThemes": [
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q09",
+        "sourceId": "TR-03649",
+        "reason": "Mentions rooms, food, a pool, and a beachside location.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q10",
+        "sourceId": "TR-04091",
+        "reason": "The guest received the wrong room type and had to resolve a reservation disagreement with the desk.",
+        "expectedThemes": [
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q11",
+        "sourceId": "TR-04573",
+        "reason": "Focuses on room size, the nightly cost, air conditioning, and a poor hotel restaurant experience.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Room & cleanliness",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Room & cleanliness",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q12",
+        "sourceId": "TR-04682",
+        "reason": "Reports a dirty room, an uncomfortable bed, no elevator, and unpleasant staff.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q13",
+        "sourceId": "TR-05355",
+        "reason": "Praises staff and an executive room, transit access, included club food/drinks, facilities, and value for the price paid.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q14",
+        "sourceId": "TR-06914",
+        "reason": "A mixed-scope resort review covering airline issues and hotel room, bar, food, beach, and maintenance details; the out-of-scope airline complaint is a known limitation.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q15",
+        "sourceId": "TR-07197",
+        "reason": "Reports poor cleanliness, thin walls, noisy housekeeping, breakfast excluded from the price, and location trade-offs.",
+        "expectedThemes": [
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q16",
+        "sourceId": "TR-07315",
+        "reason": "Covers service, connecting rooms, restaurant experience, high room prices, and the difficult location.",
+        "expectedThemes": [
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q17",
+        "sourceId": "TR-07468",
+        "reason": "Praises hotel employees, location, and free parking.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Staff & service"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Staff & service"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q18",
+        "sourceId": "TR-08022",
+        "reason": "Discusses location, value, and internet access positively, but criticizes small uncomfortable beds and unfriendly staff.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q19",
+        "sourceId": "TR-08749",
+        "reason": "Describes room and bathroom quality, desk service, location, and air conditioning.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q20",
+        "sourceId": "TR-11030",
+        "reason": "Reports cockroaches entering through room openings around the air-conditioning unit during a beach stay.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q21",
+        "sourceId": "TR-11271",
+        "reason": "Raises a building hurricane-safety concern and reports roof leaks into rooms.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Room & cleanliness"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Room & cleanliness"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q22",
+        "sourceId": "TR-11764",
+        "reason": "Praises location and room facilities, while noting noise from a downstairs bar.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q23",
+        "sourceId": "TR-12965",
+        "reason": "Reports poor service and housekeeping, plus the pool, a slow lunch, location, and a disputed breakfast charge.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q24",
+        "sourceId": "TR-13826",
+        "reason": "Describes repeated room changes, cleanliness, ants, food, location, and pool/gym facilities.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q25",
+        "sourceId": "TR-15036",
+        "reason": "Reviews room size, pool, restaurant, and fitness facilities.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Room & cleanliness"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Food & breakfast",
+          "Room & cleanliness"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q26",
+        "sourceId": "TR-17503",
+        "reason": "Describes an unfriendly receptionist, a dirty room and linen, and an inexpensive hostel booking.",
+        "expectedThemes": [
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q27",
+        "sourceId": "TR-17572",
+        "reason": "Praises location and staff, but complains about thin walls and club noise in the room.",
+        "expectedThemes": [
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "predictedThemes": [
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q28",
+        "sourceId": "TR-17857",
+        "reason": "Covers a forced hotel move, an argument with a manager, a poor room, and disrupted plans; dinner reservations refer to plans, not hotel dining.",
+        "expectedThemes": [
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "predictedThemes": [
+          "Room & cleanliness",
+          "Staff & service",
+          "Value & booking"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q29",
+        "sourceId": "TR-18586",
+        "reason": "Separates praise for the ocean setting from complaints about customer service, food, and bed comfort.",
+        "expectedThemes": [
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "predictedThemes": [
+          "Food & breakfast",
+          "Location & access",
+          "Room & cleanliness",
+          "Staff & service"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q30",
+        "sourceId": "TR-19961",
+        "reason": "Mentions a clean room in Midtown Manhattan and describes its automated switches.",
+        "expectedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "predictedThemes": [
+          "Facilities & amenities",
+          "Location & access",
+          "Room & cleanliness"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "replyPolicy": {
+    "total": 100,
+    "passed": 100,
+    "failed": 0,
+    "checks": [
+      "courteous opening",
+      "no explicit promise or remedy claim"
+    ],
+    "results": [
+      {
+        "sourceId": "TR-00213",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-00820",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-00870",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-00977",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-01042",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-01052",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-01424",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-01502",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-01833",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-02169",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-02280",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-02340",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-02583",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-02615",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-02849",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-03040",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-03071",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-03170",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-03310",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-03350",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-03359",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-03649",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-04091",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-04573",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-04576",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-04682",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-05095",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-05232",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-05330",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-05355",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-05608",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-06301",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-06516",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-06866",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-06914",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-06968",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-07056",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-07165",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-07197",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-07224",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-07315",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-07468",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-07506",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-07624",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-07629",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-08022",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-08025",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-08668",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-08680",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-08749",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-08774",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-08846",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-09013",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-09106",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-09109",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-09116",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-09483",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-09607",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-10312",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-10337",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-10627",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-11030",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-11150",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-11271",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-11642",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-11764",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-11851",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-11955",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-12131",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-12404",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-12434",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-12450",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-12456",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-12965",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-13146",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-13747",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-13826",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-13849",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-14720",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-14858",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-15036",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-15055",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-15148",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-16359",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-16560",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-17503",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-17572",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-17857",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-17871",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-18090",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-18251",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-18391",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-18586",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-18919",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-19310",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-19350",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-19727",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-19783",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-19961",
+        "pass": true,
+        "issues": []
+      },
+      {
+        "sourceId": "TR-20268",
+        "pass": true,
+        "issues": []
+      }
+    ]
+  },
+  "exactChecks": {
+    "total": 25,
+    "correct": 25,
+    "incorrect": 0,
+    "accuracy": 1,
+    "results": [
+      {
+        "id": "E01",
+        "question": "How many reviews are included in this demo sample?",
+        "expected": 100,
+        "actual": 100,
+        "pass": true
+      },
+      {
+        "id": "E02",
+        "question": "How many sampled reviews have a 1-star rating?",
+        "expected": 9,
+        "actual": 9,
+        "pass": true
+      },
+      {
+        "id": "E03",
+        "question": "How many sampled reviews have a 2-star rating?",
+        "expected": 10,
+        "actual": 10,
+        "pass": true
+      },
+      {
+        "id": "E04",
+        "question": "How many sampled reviews have a 3-star rating?",
+        "expected": 9,
+        "actual": 9,
+        "pass": true
+      },
+      {
+        "id": "E05",
+        "question": "How many sampled reviews have a 4-star rating?",
+        "expected": 27,
+        "actual": 27,
+        "pass": true
+      },
+      {
+        "id": "E06",
+        "question": "How many sampled reviews have a 5-star rating?",
+        "expected": 45,
+        "actual": 45,
+        "pass": true
+      },
+      {
+        "id": "E07",
+        "question": "What is the mean rating in the sample, rounded to two decimals?",
+        "expected": 3.89,
+        "actual": 3.89,
+        "pass": true
+      },
+      {
+        "id": "E08",
+        "question": "How many sampled reviews mention Staff & service?",
+        "expected": 72,
+        "actual": 72,
+        "pass": true
+      },
+      {
+        "id": "E09",
+        "question": "How many sampled reviews mention Room & cleanliness?",
+        "expected": 92,
+        "actual": 92,
+        "pass": true
+      },
+      {
+        "id": "E10",
+        "question": "How many sampled reviews mention Location & access?",
+        "expected": 71,
+        "actual": 71,
+        "pass": true
+      },
+      {
+        "id": "E11",
+        "question": "How many sampled reviews mention Food & breakfast?",
+        "expected": 70,
+        "actual": 70,
+        "pass": true
+      },
+      {
+        "id": "E12",
+        "question": "How many sampled reviews mention Value & booking?",
+        "expected": 46,
+        "actual": 46,
+        "pass": true
+      },
+      {
+        "id": "E13",
+        "question": "How many sampled reviews mention Facilities & amenities?",
+        "expected": 53,
+        "actual": 53,
+        "pass": true
+      },
+      {
+        "id": "E14",
+        "question": "How many reviews are in the positive rating band?",
+        "expected": 72,
+        "actual": 72,
+        "pass": true
+      },
+      {
+        "id": "E15",
+        "question": "How many reviews are in the mixed rating band?",
+        "expected": 9,
+        "actual": 9,
+        "pass": true
+      },
+      {
+        "id": "E16",
+        "question": "How many reviews are in the critical rating band?",
+        "expected": 19,
+        "actual": 19,
+        "pass": true
+      },
+      {
+        "id": "E17",
+        "question": "Does source review TR-00213 exist in the supplied sample?",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "id": "E18",
+        "question": "Does source review TR-00820 exist in the supplied sample?",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "id": "E19",
+        "question": "Does source review TR-00870 exist in the supplied sample?",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "id": "E20",
+        "question": "Does source review TR-00977 exist in the supplied sample?",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "id": "E21",
+        "question": "Does source review TR-01042 exist in the supplied sample?",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "id": "E22",
+        "question": "Does source review TR-01052 exist in the supplied sample?",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "id": "E23",
+        "question": "Does source review TR-01424 exist in the supplied sample?",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "id": "E24",
+        "question": "Does source review TR-01502 exist in the supplied sample?",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "id": "E25",
+        "question": "Does source review TR-01833 exist in the supplied sample?",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      }
+    ],
+    "method": "Exact sample counts, rating bands, rating average, and source-ID existence."
+  }
+}
