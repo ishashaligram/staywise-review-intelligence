@@ -29,7 +29,7 @@ function readJson(request) {
   });
 }
 
-const server = http.createServer(async (request, response) => {
+export async function requestHandler(request, response) {
   const url = new URL(request.url, 'http://localhost');
   if (url.pathname.startsWith('/api/')) {
     if (request.method === 'POST' && /^\/api\/reviews\/[^/]+\/ai-analysis$/.test(url.pathname)) {
@@ -64,7 +64,10 @@ const server = http.createServer(async (request, response) => {
   if (!fs.existsSync(file)) { response.writeHead(503, { 'Content-Type': 'text/plain' }); response.end('Build the client first with npm run build.'); return; }
   response.writeHead(200, { 'Content-Type': mime[path.extname(file)] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(response);
-});
+}
 
 const port = Number(process.env.PORT || 8787);
-server.listen(port, '127.0.0.1', () => console.log(`Staywise API and web app: http://127.0.0.1:${port}`));
+if (process.env.VERCEL !== '1') {
+  const server = http.createServer(requestHandler);
+  server.listen(port, '127.0.0.1', () => console.log(`Staywise API and web app: http://127.0.0.1:${port}`));
+}
