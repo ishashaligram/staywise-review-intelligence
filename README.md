@@ -1,5 +1,7 @@
 # Staywise — Hotel Review Intelligence
 
+🚀 **[Open the live application](https://staywise-review-intelligence.vercel.app)**
+
 A full-stack internship portfolio project built with **React, Vite, and Node.js**. Staywise groups a reproducible sample of 100 hotel reviews into themes, links each insight to its source, and prepares reply drafts for human approval.
 
 ## Run locally
